@@ -12,7 +12,7 @@ interface PublicConfig {
   telegramMaxBytes: number;
 }
 
-const DEFAULT_MAX = 2048 * 1024 * 1024;
+const DEFAULT_MAX = 50 * 1024 * 1024;
 
 export default function UploadSection() {
   const [config, setConfig] = useState<PublicConfig | null>(null);
